@@ -1,0 +1,3 @@
+# Dataset Scaling Strategy
+
+To scale this dataset from 50 examples to thousands of examples, I would collect resumes from publicly available resume datasets and synthetic resume generators. All personally identifiable information (PII) would be anonymized to protect privacy. The dataset would include resumes from multiple industries, experience levels, education backgrounds, languages, layouts, and edge cases. Automated validation scripts would verify JSON schema correctness, while manual quality reviews would ensure accurate annotations and consistent formatting before using the dataset for fine-tuning.

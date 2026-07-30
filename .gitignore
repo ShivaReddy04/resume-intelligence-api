@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+resume-intelligence-llm/venv/
+
+# VSCode & IDE
+.vscode/
+.idea/
+
+# Distribution / packaging
+*.egg-info/
+build/
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
