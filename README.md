@@ -21,3 +21,12 @@ uvicorn app.main:app --reload
 
 ## API
 POST /parse
+
+
+# Repository Contents
+
+- 📄 Research & Model Selection (PDF)
+- 📄 Fine-Tuning Pipeline Design (PDF)
+- 📄 Evaluation Framework (PDF)
+- 📁 Resume Instruction-Tuning Dataset
+- 🚀 FastAPI Inference API
